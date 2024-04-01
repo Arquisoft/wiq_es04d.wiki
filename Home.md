@@ -1,1 +1,1 @@
-Welcome to the wiq_es04d wiki!
+¡Bienvenidos a la wiki del Grupo 04d de la asignatura ASW!
