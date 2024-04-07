@@ -7,3 +7,7 @@ Hemos decidido utilizar JavaScript en toda la aplicación.
 # Inconvenientes
 * JavaScript es un lenguaje basado en eventos y asíncrono, lo que puede complicar el manejo de operaciones asíncronas, especialmente para desarrolladores menos experimentados.
 * La ausencia de un sistema de tipos estáticos en JavaScript puede llevar a errores más difíciles de detectar durante la fase de desarrollo, lo que puede aumentar el riesgo de fallos y reducir la mantenibilidad del código, especialmente en proyectos grandes y complejos.
+# Alternativas consideradas
+* TypeScript: Una alternativa a JavaScript que agrega tipos estáticos opcionales y otras características avanzadas que pueden mejorar la robustez y mantenibilidad del código.
+* Python: Aunque no es tan común en el desarrollo web como JavaScript, Python es un lenguaje versátil con una amplia gama de bibliotecas y frameworks que podrían adaptarse bien a un proyecto de juego de preguntas.
+* Java: Java es otro lenguaje popular, especialmente en el desarrollo empresarial. Si bien puede ser más verboso que JavaScript, ofrece un alto rendimiento y robustez para aplicaciones de misión crítica.
