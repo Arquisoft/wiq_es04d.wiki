@@ -2,11 +2,6 @@
 Se ha decidido seleccionar una máquina virtual (MV) de Azure utilizando el crédito limitado para estudiantes para alojar una aplicación web. La configuración de la MV será Ubuntu 20.04 LTS, con 1 vCPU, 2 GiB de memoria, y arquitectura de 64 bits.
 
 # Justificación
-
-Decisión
-Se ha decidido seleccionar una máquina virtual (MV) de Azure utilizando el crédito limitado para estudiantes para alojar una aplicación web. La configuración de la MV será Ubuntu 20.04 LTS, con 1 vCPU, 2 GiB de memoria, y arquitectura de 64 bits.
-
-Justificación
 Esta elección se basa en varios factores fundamentales:
 * Adecuación al Propósito: Ubuntu 20.04 LTS es un sistema operativo estable y seguro, ideal para servir aplicaciones web, proporcionando un entorno compatible con muchas tecnologías de desarrollo web.
 * Costo-Efectividad: Dado que los recursos financieros son limitados por el crédito estudiantil, seleccionar una configuración con 1 vCPU y 2 GiB de memoria optimiza el uso del crédito, permitiendo operar la MV por un periodo más extenso antes de necesitar recarga o adicional financiación.
